@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f2e9">
+  <meta name="description" content="有数，一本可以离线使用的家庭账本。">
+  <title>有数 · 每一笔，都算数。</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="ledger.js"></script>
+  <script defer src="reserves.js"></script>
+  <script defer src="views.js"></script>
+  <script defer src="year-views.js"></script>
+  <script defer src="recurring-views.js"></script>
+  <script defer src="reserve-views.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">跳到内容</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="#overview" aria-label="有数，回到总览">
+        <img src="mark.svg" alt="" width="42" height="42">
+        <span><strong>有数<span class="brand-dot">.</span></strong><small>Every Penny Counts</small></span>
+      </a>
+      <nav aria-label="账本导航">
+        <a href="#overview" data-page="overview">总览</a>
+        <a href="#journal" data-page="journal">收支记录</a>
+        <a href="#budgets" data-page="budgets">预算信封</a>
+        <a href="#trends" data-page="trends">趋势</a>
+        <a href="#data" data-page="data">数据</a>
+      </nav>
+      <button class="button primary add" data-action="new"><span data-icon="plus"></span>记一笔</button>
+    </div>
+  </header>
+  <main class="shell" id="content" tabindex="-1">
+    <section class="page-heading" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow" id="page-kicker"></p>
+        <h1 id="page-title"></h1>
+        <p class="page-description" id="page-description"></p>
+      </div>
+      <div class="period-controls">
+      <nav class="scope-tabs" id="period-picker" aria-label="统计周期" hidden></nav>
+      <div class="month-picker" id="month-picker" aria-label="账本月份">
+        <button class="icon-button" data-action="previous" aria-label="上个月"><span data-icon="left"></span></button>
+        <label class="month-label"><span data-icon="calendar"></span><input type="month" id="month-field" aria-label="选择月份" min="1900-01" max="9999-12"><span id="month-text" aria-hidden="true"></span></label>
+        <button class="icon-button" data-action="next" aria-label="下个月"><span data-icon="right"></span></button>
+      </div>
+      <div class="month-picker" id="year-picker" aria-label="账本年份" hidden>
+        <button class="icon-button" data-action="previous-year" aria-label="上一年"><span data-icon="left"></span></button>
+        <label class="year-label"><input type="number" id="year-field" aria-label="选择年份" min="1900" max="9999" step="1"> 年</label>
+        <button class="icon-button" data-action="next-year" aria-label="下一年"><span data-icon="right"></span></button>
+      </div></div>
+    </section>
+    <div id="view"></div>
+    <noscript>请开启 JavaScript 以使用本地账本。</noscript>
+  </main>
+  <footer class="shell footer"><span>有数 · 家庭账本</span><a id="storage-label" href="#data"></a></footer>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <div id="notice" class="notice" role="status"></div>
+  <input hidden type="file" accept=".json,application/json" id="import-file">
+</body>
+</html>
