@@ -1,6 +1,8 @@
 # 有数 · Every Penny Counts
 
 [![make.fun 家庭预算网站比赛](https://make.fun/badge/best-household-budget-site-20261126-1457.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457?utm_source=github&utm_medium=readme&utm_campaign=best-household-budget-site-20261126-1457)
+[![比赛排名](https://make.fun/badge/best-household-budget-site-20261126-1457/dzhao925/Every-Penny-Counts/rank.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-household-budget-site-20261126-1457)
+[![比赛奖励](https://make.fun/badge/best-household-budget-site-20261126-1457/dzhao925/Every-Penny-Counts/reward.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457?utm_source=github&utm_medium=readme&utm_campaign=best-household-budget-site-20261126-1457)
 
 每一笔，都算数。一本离线家庭账本，可按月记账、制作下一年的预算、回顾全年开销，并在固定项目到期时手动确认入账。
 
@@ -50,4 +52,4 @@ node main.ts
 
 重复生成可使用相同的输出目录。如果旧输出含有已从源码移除的文件，程序会指出该文件并提示使用新的输出目录，避免把旧版代码或截图带入评审。
 
-比赛截止为北京时间 2026 年 11 月 29 日 22:57。公开 GitHub 路线还需按真实仓库填写三枚实时徽章、仓库 About 和主题，指定参赛提交的 commit，并附上实际开发会话。工作树预检与服务端正式接收、评分分别进行。[比赛页面](https://make.fun/bounty/best-household-budget-site-20261126-1457) · [官方提交规则](https://make.fun/api/competitions/best-household-budget-site-20261126-1457/requirements)
+比赛截止为北京时间 2026 年 11 月 29 日 22:57。正式提交时指定参赛 commit，并附上实际开发会话。工作树预检与服务端正式接收、评分分别进行。[比赛页面](https://make.fun/bounty/best-household-budget-site-20261126-1457) · [官方提交规则](https://make.fun/api/competitions/best-household-budget-site-20261126-1457/requirements)
